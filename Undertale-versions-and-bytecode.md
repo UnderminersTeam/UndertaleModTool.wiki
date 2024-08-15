@@ -44,7 +44,7 @@ v1.10 | 16 | 2  | cf8f7e3858bfbc46478cc155b78fb170 | (Nintendo Switch) | **No PC
 v1.11 | 16 | 2  | 113ef42e8cb91e5faf780c426679ec3a | (Nintendo Switch) | **No PC version *(yet?)*** this was the recent patch to fix the save files getting removed bug on Switch ([see discussion](https://www.reddit.com/r/Underminers/comments/9j2dbj/could_someone_download_the_111_to_see_if_there/))
 v1.11X | ? | 2  | Unknown | (Xbox) | **No PC version** the initial Xbox release
 v1.12X | ? | 2  | Unknown | (Xbox) | **No PC version** presumed to fix event order issues
-v1.13X | 17 | 2  | DA279D9B8FE2125A192780E25DADFF69 | (Xbox) | **No PC version** no known changes; listed MD5 from dump shared by @danielah05
+v1.13X | 17 | 2  | DA279D9B8FE2125A192780E25DADFF69 | (Xbox) | **No PC version** no known changes; listed MD5 from dump by @InvoxiPlayGames, @danielah05 and @Vultumast
 
 Some of the data is collected by [@krzys-h](https://github.com/krzys-h), some more was contributed by [@Mc-muffin](https://github.com/Mc-muffin): https://github.com/krzys-h/UndertaleModTool/issues/22#issuecomment-428004703, and various other contributors
 
