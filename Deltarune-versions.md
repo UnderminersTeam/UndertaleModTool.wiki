@@ -287,5 +287,54 @@ So far all versions on GMS 2.3+. All times listed are UTC.
 <td>2022-02-25 05:58:00</td>
 <td>2022-02-25 06:11:14</td>
 </tr>
+</tr>
+<td>1.12 (Win, Steam)</td>
+<td><code>7fa7658151211076fa09be378bd6bd2b</code></td>
+<td>2022-03-28 03:06:25</td>
+<td>2022-04-11 01:36:32</td>
+<td rowspan=8>from the steam chapter1.2.112.windows7fix beta branch</td>
+</tr>
+<tr>
+<td>1.12 (OSX, Steam)</td>
+<td><code>d690655274680818a20a9b8ca9063fa0</code></td>
+<td>2022-04-06 02:07:22</td>
+<td>2022-04-11 01:36:32</td>
+</tr>
+</tr>
+<td>1.13 (Win, Steam)</td>
+<td><code>d64c80f30ec1aa5718307a2c6ea8ddb5</code></td>
+<td>2022-04-12 07:02:38</td>
+<td>2022-04-12 10:02:48</td>
+</tr>
+<tr>
+<td>1.13 (OSX, Steam)</td>
+<td><code>9b64c6f635c1c947c2bf41cb0451ae20</code></td>
+<td>2022-04-12 07:15:36</td>
+<td>2022-04-12 10:02:48</td>
+</tr>
+</tr>
+<td>1.14 (Win, Steam)</td>
+<td><code>8892aca0ece33a17711d7780c70ca3de</code></td>
+<td>2022-04-14 10:04:42</td>
+<td>2022-04-14 10:47:50</td>
+</tr>
+<tr>
+<td>1.14 (OSX, Steam)</td>
+<td><code>8da81b7f8181a42000bcdf0a026af8cb</code></td>
+<td>2022-04-14 10:37:41</td>
+<td>2022-04-14 10:47:50</td>
+</tr>
+</tr>
+<td>1.15 (Win, Steam)</td>
+<td><code>ed4568bab864166bfd6322ceeb3fb544</code></td>
+<td>2022-04-27 07:30:33</td>
+<td>2022-06-06 10:02:11</td>
+</tr>
+<tr>
+<td>1.15 (OSX, Steam)</td>
+<td><code>86f5dc78d9e9529921f4a405232007ed</code></td>
+<td>2022-04-27 07:54:45</td>
+<td>2022-06-06 10:02:11</td>
+</tr>
 </tbody>
 </table>
