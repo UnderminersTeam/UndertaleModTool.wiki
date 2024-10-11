@@ -33,7 +33,7 @@ v1.08 | 16 | 1.4.1539 | 5903fc5cb042a728d4ad8ee9e949c6eb | (Windows, Steam) |
 v1.08 | 16 | 1.4.1539 | e996649a751e5dc5182b8416168042b5 | (Linux, Steam) |  
 v1.08 | 16 | 1.4.1539 | 5cdb1e4dba5847bf92d7bf8f867952aa | (OSX, Steam) |  
 v1.08 | 16 | 1.4.1539 | 8d2e7d83f45e3f9c4c166fdc9ac18eb1 | (PS Vita) |  
-v1.08 | 16 | 1.4.1539 | Unknown | (PS4) |  
+v1.08 | 16 | 1.4.1539 | 5abe61c1627a35b2e006a11e6ee2eb8f | (PS4) |  
 v1.08 | 16 | 1.4.1539 | ff4f10d0434b332f46e1f35a900ec862 | (Collector's Edition/Windows 10 store edition/Humble Bundle/GOG/Xbox Game Pass [not the Xbox One version]) |  
 v1.08 | 16 | 1.4.1539 | a6036317aa1d668bdd9ec3669e6c266c | (Linux, Humble Bundle) |
 v1.08 | 16 | 1.4.1804 | dc0f9737c6bbc22902792c3c7e6dcadd | (OSX, Humble Bundle) |
