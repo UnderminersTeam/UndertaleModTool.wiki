@@ -340,7 +340,7 @@ So far all versions on GMS 2.3+. All times listed are UTC.
 <td>1.16 (Win, Steam)</td>
 <td></td>
 <td></td>
-<td>2025-11-25 21:45:00</td>
+<td>2024-11-25 21:45:00</td>
 <td rowspan=2>from the steam chapter1.2.lts.test beta branch</td>
 </tr>
 <tr>
