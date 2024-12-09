@@ -341,13 +341,19 @@ So far all versions on GMS 2.3+. All times listed are UTC.
 <td></td>
 <td></td>
 <td>2024-11-25 21:45:00</td>
-<td rowspan=2>from the steam chapter1.2.lts.test beta branch</td>
+<td rowspan=3>from the steam chapter1.2.lts.test beta branch</td>
 </tr>
 <tr>
 <td>1.17 (Win, Steam)</td>
 <td><code>6a68061f85445ad705fa200166eec39f</code>(Chapter Select)<br><code>c1ca85183719efb37ac9d964d779b408</code>(Chapter 1)<br><code>1d6249d396ee0812380e1a76e256d6a9</code>(Chapter 2)</td>
 <td>2024-11-26 09:25:59 (Chapter Select)<br>2024-11-26 09:02:10 (Chapter 1)<br>2024-11-26 09:05:13 (Chapter 2)</td>
 <td>2024-11-26 12:08:00</td>
+</tr>
+<tr>
+<td>1.19 (Win, Steam)</td>
+<td><code>7ad299a8b33fa449e20edfe0fededdb2</code>(Chapter Select)<br><code>49476485d79690b237ebac7275dbc65a</code>(Chapter 1)<br><code>aa74a880006c0186506842d3d25ff855</code>(Chapter 2)</td>
+<td>2024-12-05 10:10:32 (Chapter Select)<br>2024-12-05 10:03:20 (Chapter 1)<br>2024-12-05 10:04:48 (Chapter 2)</td>
+<td>2024-12-09 01:35:25</td>
 </tr>
 </tbody>
 </table>
