@@ -338,8 +338,8 @@ So far all versions on GMS 2.3+. All times listed are UTC.
 </tr>
 <tr>
 <td>1.16 (Win, Steam)</td>
-<td></td>
-<td></td>
+<td><code>498fa77370216bca0447416a49f34bef</code>(Chapter Select)<br><code>fc4926f0a92e732b8f47957beb8205fd</code>(Chapter 1)<br><code>c719397daf314cdafe56e777743eda73</code>(Chapter 2)</td>
+<td>2024-11-25 06:38:08 (Chapter Select)<br>2024-11-25 06:20:22 (Chapter 1)<br>2024-11-25 06:23:17 (Chapter 2)</td>
 <td>2024-11-25 21:45:00</td>
 <td rowspan=3>from the steam chapter1.2.lts.test beta branch</td>
 </tr>
