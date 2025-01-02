@@ -53,14 +53,35 @@ The backgrounds now don't go here - they go into SPRT. This chunk is just tile s
 There is some more data inserted after OriginY and before the list of textures starts. Meaning unknown.
 
 ```csharp
+public enum AnimationSpeedMode {
+    FramesPerSecond = 0,
+    FramesPerGameFrame = 1
+}
+
+public enum SpriteType
+{
+	Bitmap = 0,
+	SWF = 1,
+	Spine = 2,
+	Vector = 3
+}
+
 // ... after OriginY
             if (data.GEN8.Major >= 2)
             {
-                int GMS2Unknown1 = -1;
-                uint GMS2Unknown2 = 1;
-                uint GMS2Unknown3 = 0;
-                float GMS2Unknown4 = 15.0f; // animation speed?
-                uint GMS2Unknown5 = 0;
+                int GMS2Unknown1; // Always -1, no matter what
+                uint version; // 3 as of the latest version of GMAssetCompiler
+                SpriteType spriteType;
+                float animationSpeed;
+                AnimationSpeedMode animationSpeedMode;
+
+                if (version >= 2) {
+                    int sequenceOffset;
+                }
+
+                if (version >= 3) {
+                    int nineSliceOffset;
+                }
             }
 // ... before Textures
 ```
