@@ -1,5 +1,5 @@
 These are some great resources about GM:S data file format and VM bytecode:
-* https://pcy.ulyssis.be/undertale/
+* https://tomat.dev/undertale/
 * [https://github.com/donkeybonks/acolyte/wiki/Bytecode](https://web.archive.org/web/20201230212259/https://github.com/donkeybonks/acolyte/wiki/Bytecode) (archive.org link as the original no longer exists)
 * https://github.com/PoroCYon/Altar.NET
 * https://github.com/WarlockD/GMdsam
@@ -9,7 +9,7 @@ This page is a list of corrections to things that have either changed in newer v
 ## Unpacking / data structure
 
 ### SimpleList vs PointerList
-https://pcy.ulyssis.be/undertale/unpacking-corrected sometimes specifies List<T> for things that are simple lists, not lists of pointers. If in doubt, check the UndertaleModTool source code.
+https://tomat.dev/undertale/unpacking-corrected sometimes specifies List<T> for things that are simple lists, not lists of pointers. If in doubt, check the UndertaleModTool source code.
 
 ### GEN8.Debug
 This is a flag that disables the debugger. If you disable it, the game will wait on the splash screen for the debugger to connect, listening on a port...
@@ -300,7 +300,7 @@ Success!
 ## Decompilation / VM bytecode
 
 ### The POP instruction
-The https://pcy.ulyssis.be/undertale/decompilation-corrected description of POP instruction is wrong, TypePair and InstanceType are swapped. The correct definition is as follows:
+The https://tomat.dev/undertale/decompilation-corrected description of POP instruction is wrong, TypePair and InstanceType are swapped. The correct definition is as follows:
 
     0x45: Pop
         Block1
