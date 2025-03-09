@@ -1,4 +1,4 @@
-Audio groups are basically detached data files with just audio data. Audio group 0 is in the data.win directly, higher ones are stored in audiogroup*n*.dat. The format is a FORM chunk with just AUDO in it.
+Audio groups are basically detached IFF files with just audio data. Audio group 0 is in the data.win directly, higher ones are stored in audiogroup*n*.dat. The file contains a `FORM` chunk with just `AUDO` in it.
 
 The `SOND` entries have two values: `GroupID` and `AudioID`. `GroupID` specifies the ID of the group where the audio file resides, and AudioID is the index of the audio file in that group's `AUDO` chunk. So the structure goes like this:
 ```
@@ -12,4 +12,4 @@ snd_sound7: GroupID=1 AudioID=3
 
 ```
 
-If the game doesn't use audio groups, then AGRP is totally empty (you don't even get a default 0 entry for the stuff inside data.win!)
+If the game doesn't use audio groups, then `AGRP` is totally empty (you don't even get a default group for the stuff inside data.win!)
