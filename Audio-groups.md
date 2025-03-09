@@ -1,6 +1,6 @@
-Audio groups basically is detached files with audio data. Audio group 0 is in the data.win directly, higher ones are stored in audiogroup*n*.dat. The format is a FORM chunk with just AUDO in it.
+Audio groups are basically detached data files with just audio data. Audio group 0 is in the data.win directly, higher ones are stored in audiogroup*n*.dat. The format is a FORM chunk with just AUDO in it.
 
-The SOND entries have two values, GroupID and AudioID. GroupID specifies the file for the group, and AudioID is the index in AUDO chunk for that group, so the structure goes something like this:
+The `SOND` entries have two values: `GroupID` and `AudioID`. `GroupID` specifies the ID of the group where the audio file resides, and AudioID is the index of the audio file in that group's `AUDO` chunk. So the structure goes like this:
 ```
 snd_sound1: GroupID=0 AudioID=0
 snd_sound2: GroupID=0 AudioID=1
