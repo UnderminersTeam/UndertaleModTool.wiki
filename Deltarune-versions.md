@@ -374,34 +374,118 @@ So far all versions on GMS 2.3+. All times listed are UTC.
 <tbody>
 
 <tr>
-<td>2025-06-04 14:55:31</td>
+<td rowspan=5>2025-06-04 14:55:31</td>
+<td>Chapter Select</td>
 <td>???</td>
 <td>???</td>
 <td>???</td>
-<td>???</td>
-<td>initial release</td>
+<td rowspan=5>initial release</td>
 </tr>
 
 <tr>
-<td>2025-06-06 11:11:33</td>
-<td>???</td>
-<td>???</td>
-<td>???</td>
-<td>???</td>
-<td>???</td>
-</tr>
-
-<tr>
-<td>2025-06-08 04:25:01</td>
-<td>???</td>
-<td>???</td>
+<td>Chapter 1</td>
 <td>???</td>
 <td>???</td>
 <td>???</td>
 </tr>
 
 <tr>
-<td rowspan=5>2025-06-09 07:39:07</td>
+<td>Chapter 2</td>
+<td>???</td>
+<td>???</td>
+<td>???</td>
+</tr>
+
+<tr>
+<td>Chapter 3</td>
+<td>???</td>
+<td>???</td>
+<td>???</td>
+</tr>
+
+<tr>
+<td>Chapter 4</td>
+<td>???</td>
+<td>???</td>
+<td>???</td>
+</tr>
+
+<tr>
+<td rowspan=5>2025-06-06 11:11:33</td>
+<td>Chapter Select</td>
+<td>???</td>
+<td>???</td>
+<td>???</td>
+<td rowspan=5>???</td>
+</tr>
+
+<tr>
+<td>Chapter 1</td>
+<td>???</td>
+<td>???</td>
+<td>???</td>
+</tr>
+
+<tr>
+<td>Chapter 2</td>
+<td>???</td>
+<td>???</td>
+<td>???</td>
+</tr>
+
+<tr>
+<td>Chapter 3</td>
+<td>???</td>
+<td>???</td>
+<td>???</td>
+</tr>
+
+<tr>
+<td>Chapter 4</td>
+<td>???</td>
+<td>???</td>
+<td>???</td>
+</tr>
+
+<tr>
+<td rowspan=5>2025-06-08 04:25:01 (Win, Steam)</td>
+<td>Chapter Select</td>
+<td>v14</td>
+<td><code>4713153767a8a141c304510178165177</code></td>
+<td>2025-06-07 05:45:14</td>
+<td rowspan=5><a href="https://bsky.app/profile/undertale.com/post/3lr35dqmtlk2a">changelog</a></td>
+</tr>
+
+<tr>
+<td>Chapter 1</td>
+<td>1.36</td>
+<td><code>fae8de1800742cbc897ae61477dc790b</code></td>
+<td>2025-06-06 01:49:48</td>
+</tr>
+
+<tr>
+<td>Chapter 2</td>
+<td>1.42</td>
+<td><code>308317d0a4f8c24e3216bbda08f8a5c4</code></td>
+<td>2025-06-07 05:26:41</td>
+</tr>
+
+<tr>
+<td>Chapter 3</td>
+<td>v0.0.088</td>
+<td><code>22a74e2e2a9b5ae9c3245c66b775b9fa</code></td>
+<td>2025-06-07 05:32:47</td>
+</tr>
+
+<tr>
+<td>Chapter 4</td>
+<td>v0.0.087</td>
+<td><code>b7b393983161731a368e00c0e9b60b86</code></td>
+<td>2025-06-07 05:42:51</td>
+</tr>
+
+<tr>
+<td rowspan=5>2025-06-09 07:39:07 (Win, Steam)</td>
 <td>Chapter Select</td>
 <td>v14</td>
 <td><code>bdd3fbeb0f51a7b522ca296092a20853</code></td>
