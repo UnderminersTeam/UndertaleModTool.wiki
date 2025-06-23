@@ -376,38 +376,38 @@ So far all versions on GMS 2.3+. All times listed are UTC.
 <tr>
 <td rowspan=5>2025-06-04 14:55:31 (Win, Steam)</td>
 <td>Chapter Select</td>
-<td>???</td>
-<td>???</td>
-<td>???</td>
+<td>v14</td>
+<td><code>882fef5d906d641b728668213e2fba8a</code></td>
+<td>2025-06-02 08:14:53</td>
 <td rowspan=5>initial release</td>
 </tr>
 
 <tr>
 <td>Chapter 1</td>
-<td>???</td>
-<td>???</td>
-<td>???</td>
+<td>1.36</td>
+<td><code>1c4d8f3f6ddc3b584596eac12d56d551</code></td>
+<td>2025-06-02 08:07:56</td>
 </tr>
 
 <tr>
 <td>Chapter 2</td>
-<td>???</td>
-<td>???</td>
-<td>???</td>
+<td>1.41</td>
+<td><code>8fb8303f2175c81020a8bfcdc168db51</code></td>
+<td>2025-06-02 08:08:33</td>
 </tr>
 
 <tr>
 <td>Chapter 3</td>
-<td>???</td>
-<td>???</td>
-<td>???</td>
+<td>v0.0.086</td>
+<td><code>27473faaa63f6720e7169200edfbe314</code></td>
+<td>2025-06-02 08:10:10</td>
 </tr>
 
 <tr>
 <td>Chapter 4</td>
-<td>???</td>
-<td>???</td>
-<td>???</td>
+<td>v0.0.085</td>
+<td><code>2c24bf9c618ff7f8f151481bdc405490</code></td>
+<td>2025-06-02 08:12:39</td>
 </tr>
 
 <tr>
