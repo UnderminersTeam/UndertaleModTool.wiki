@@ -357,3 +357,84 @@ So far all versions on GMS 2.3+. All times listed are UTC.
 </tr>
 </tbody>
 </table>
+
+
+# Chapter 1-4
+<table>
+<thead>
+<tr>
+<th>Release date</th>
+<th>File</th>
+<th>Version</th>
+<th>MD5 of data.win/ios</th>
+<th>Build timestamp</th>
+<th>Notes </th>
+</tr>
+</thead>
+<tbody>
+
+<tr>
+<td>2025-06-04 14:55:31</td>
+<td>???</td>
+<td>???</td>
+<td>???</td>
+<td>???</td>
+<td>initial release</td>
+</tr>
+
+<tr>
+<td>2025-06-06 11:11:33</td>
+<td>???</td>
+<td>???</td>
+<td>???</td>
+<td>???</td>
+<td>???</td>
+</tr>
+
+<tr>
+<td>2025-06-08 04:25:01</td>
+<td>???</td>
+<td>???</td>
+<td>???</td>
+<td>???</td>
+<td>???</td>
+</tr>
+
+<tr>
+<td rowspan=5>2025-06-09 07:39:07</td>
+<td>Chapter Select</td>
+<td>v14</td>
+<td><code>bdd3fbeb0f51a7b522ca296092a20853</code></td>
+<td>2025-06-08 05:40:12</td>
+<td rowspan=5><a href="https://bsky.app/profile/undertale.com/post/3lr5y5g5jpk2b">changelog</a></td>
+</tr>
+
+<tr>
+<td>Chapter 1</td>
+<td>1.36</td>
+<td><code>fae8de1800742cbc897ae61477dc790b</code></td>
+<td>2025-06-06 01:49:48</td>
+</tr>
+
+<tr>
+<td>Chapter 2</td>
+<td>1.42</td>
+<td><code>308317d0a4f8c24e3216bbda08f8a5c4</code></td>
+<td>2025-06-07 05:26:41</td>
+</tr>
+
+<tr>
+<td>Chapter 3</td>
+<td>0.0.089</td>
+<td><code>d0bbc2fcc8f9a8c797509b672e69b79e</code></td>
+<td>2025-06-08 05:29:12</td>
+</tr>
+
+<tr>
+<td>Chapter 4</td>
+<td>0.0.088</td>
+<td><code>eea2ba07588f2b8555c016ee3978aeef</code></td>
+<td>2025-06-08 05:36:09</td>
+</tr>
+</tbody>
+</table>
