@@ -631,5 +631,42 @@ So far all versions on GMS 2.3+. All times listed are UTC.
 <td><code>300559ed63e1009fd694deb2784bf1c6</code></td>
 <td>2025-07-23 01:45:34</td>
 </tr>
+
+<tr>
+<td rowspan=5>2025-08-26 01:27:52 (Win, Steam)</td>
+<td>Chapter Select</td>
+<td>v17</td>
+<td><code>5d3e158dbe6888fbf24471019fbde3c9</code></td>
+<td>2025-08-21 02:09:09</td>
+<td rowspan=5><a href="https://bsky.app/profile/undertale.com/post/3lxbfrqodwc2l">changelog</a></td>
+</tr>
+
+<tr>
+<td>Chapter 1</td>
+<td>1.41</td>
+<td><code>f2ca0969e982c9dedc77ea5ec0db0972</code></td>
+<td>2025-08-06 02:17:46</td>
+</tr>
+
+<tr>
+<td>Chapter 2</td>
+<td>1.47</td>
+<td><code>d96e6afd0b40f8b4a39cae86d0f89a0b</code></td>
+<td>2025-08-06 02:21:31</td>
+</tr>
+
+<tr>
+<td>Chapter 3</td>
+<td>v0.0.099</td>
+<td><code>a3d804e9b101c0d1a6c71117da214f71</code></td>
+<td>2025-08-06 02:28:28</td>
+</tr>
+
+<tr>
+<td>Chapter 4</td>
+<td>v0.0.100</td>
+<td><code>591bf5321c70f17818559b8a50a99a7f</code></td>
+<td>2025-08-21 02:05:41</td>
+</tr>
 </tbody>
 </table>
